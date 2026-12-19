@@ -1,0 +1,6 @@
+{
+  "name": "usage-monitor-autostart",
+  "displayName": "Usage Monitor 開機自動載入（繁中＋頂欄膠囊）",
+  "description": "Starts Usage Monitor's background bridge immediately when Antigravity opens so Traditional Chinese UI and the top-right quota/context capsule apply automatically without opening the panel first.",
+  "version": "1.0.0"
+}
